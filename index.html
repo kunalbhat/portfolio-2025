@@ -6,73 +6,62 @@
     <title>Kunal Bhat</title>
     <meta
       name="description"
-      content="Kunal Bhat, a Chicago-based designer who moves between design, product, and engineering."
+      content="Kunal Bhat, a Chicago-based product designer who moves between design, product, and engineering."
     />
+    <meta name="theme-color" content="#f5f2ec" />
+    <meta name="color-scheme" content="light only" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 4'%3E%3Crect width='4' height='4' fill='%23cfa575'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='4' width='22' height='24' rx='2' fill='%23e3dcf1' transform='rotate(-6 16 16)'/%3E%3Crect x='5' y='4' width='22' height='24' rx='2' fill='%23fffdf9' stroke='%23cfc5e6' transform='rotate(4 16 16)'/%3E%3C/svg%3E"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=2026120201" />
     <script>
-      try {
-        const theme = localStorage.getItem("theme");
-        if (theme) document.documentElement.dataset.theme = theme;
-      } catch (e) {}
+      // Hold the entrance until the type has loaded (or a moment has passed)
+      document.documentElement.classList.add("js");
     </script>
   </head>
-  <body>
-    <main>
-      <header>
-        <h1>Kunal Bhat</h1>
-        <p class="role">Designer</p>
-      </header>
+  <body ontouchstart="">
+    <!-- A fibrous paper ground with a few panes of frosted glass laid over it -->
+    <div class="paper" aria-hidden="true">
+      <div class="sheet sheet--vellum" data-depth="14"></div>
+      <div class="sheet sheet--milk" data-depth="8"></div>
+      <div class="sheet sheet--lilac" data-depth="20"></div>
+      <div class="sheet sheet--slip" data-depth="26"></div>
+    </div>
 
-      <section class="bio">
-        <p>
-          Multidisciplinary product designer with experience across design,
-          product management, and engineering. Designing and building go hand
-          in hand for me.
-        </p>
-        <p>
-          For nearly two decades I've moved between those disciplines. The
-          early, zero-to-one stretch of making something new is where I'm
-          happiest.
-        </p>
-        <p>Based in Chicago.</p>
-      </section>
+    <div class="page">
+      <main>
+        <header class="intro">
+          <h1 class="intro__name" aria-label="Kunal Bhat"><span class="word" aria-hidden="true"><span class="ch" style="--i: 0">K</span><span class="ch" style="--i: 1">u</span><span class="ch" style="--i: 2">n</span><span class="ch" style="--i: 3">a</span><span class="ch" style="--i: 4">l</span></span> <span class="word" aria-hidden="true"><span class="ch" style="--i: 5">B</span><span class="ch" style="--i: 6">h</span><span class="ch" style="--i: 7">a</span><span class="ch" style="--i: 8">t</span></span></h1>
+          <p class="intro__lead">
+            Product designer in Chicago. For nearly two decades I&rsquo;ve
+            moved between design, product, and engineering&nbsp;&mdash;
+            <span class="soft">designing and building go hand in hand for me.</span>
+          </p>
+          <p class="intro__links">
+            <a
+              class="pill"
+              href="https://www.linkedin.com/in/kunal-s-bhat/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Say hello on LinkedIn <span class="pill__arrow" aria-hidden="true">&#8599;</span></a
+            >
+          </p>
+        </header>
+      </main>
 
-      <figure class="blocks" aria-label="A few toy blocks you can move around">
-        <p class="prompt" aria-hidden="true">Build something.</p>
-        <canvas id="blocks" aria-hidden="true"></canvas>
-        <button type="button" id="lamp-switch" class="lamp-switch">
-          Turn the lamp off (dark mode)
-        </button>
-      </figure>
-
-      <footer>
+      <footer class="foot">
         <span>&copy; <span id="year">2026</span> Kunal Bhat</span>
-        <span class="dot" aria-hidden="true">·</span>
-        <a
-          href="https://www.linkedin.com/in/kunal-s-bhat/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >LinkedIn</a
-        >
       </footer>
-    </main>
+    </div>
 
-    <script src="./vendor/matter.min.js"></script>
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-    <script src="./theme.js"></script>
-    <script src="./blocks.js"></script>
+    <script src="./paper.js?v=2026120201"></script>
     <script>
       window.va =
         window.va ||
