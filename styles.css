@@ -305,7 +305,7 @@ a.pill:active {
 
   main {
     justify-content: flex-end;
-    padding-bottom: 8px;
+    padding-bottom: 9svh;
   }
 
   /* The glass stack holds the top; the words stand on the bottom */
@@ -331,17 +331,14 @@ a.pill:active {
     line-height: 1.4;
   }
 
-  /* A full-width, thumb-sized button */
+  /* A thumb-sized button, only as wide as its words */
   .intro__links {
     margin-top: 28px;
   }
 
   .pill {
-    display: flex;
-    justify-content: space-between;
-    width: 100%;
-    max-width: 420px;
-    height: 58px;
+    gap: 10px;
+    height: 54px;
     padding: 0 24px;
     font-size: 17px;
   }
@@ -407,7 +404,11 @@ a.pill:active {
 /* Shorter phones: a slightly smaller name so it all fits on one screen */
 @media (max-width: 839px) and (max-height: 720px) {
   .intro {
-    padding-top: 20svh;
+    padding-top: 14svh;
+  }
+
+  main {
+    padding-bottom: 6svh;
   }
 
   .intro__name {
